@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "7.0",
-  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-7.0.apk",
-  "notes_fa": "آپدیت خودکار داخل اپ اضافه شد.",
-  "notes_en": "In-app automatic updates."
+  "versionCode": 7,
+  "versionName": "8.0",
+  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-8.0.apk",
+  "notes_fa": "کاراکتر متحرک تمرین‌ها حالا شکل آناتومی عضلات رو داره (عضله‌های قرمز روی پس‌زمینه‌ی کرم).",
+  "notes_en": "Exercise animations now use an anatomical muscle figure."
 }
