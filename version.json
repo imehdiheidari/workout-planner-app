@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "9.0",
-  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-9.0.apk",
-  "notes_fa": "آدمک تمرین‌ها سه‌بعدی و واقعی شد: بدن انسان با تناسب واقعی و ظاهر عضلانی.",
-  "notes_en": "Exercise animations now use a realistic 3D anatomical figure."
+  "versionCode": 9,
+  "versionName": "10.0",
+  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-10.0.apk",
+  "notes_fa": "آدمک عضلانی قرمز برگشت، با حرکات روون‌تر و طبیعی‌تر.",
+  "notes_en": "The red muscle figure is back, with smoother, more natural motion."
 }
