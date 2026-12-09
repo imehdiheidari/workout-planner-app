@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "12.0",
-  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-12.0.apk",
-  "notes_fa": "آدمک سه‌بعدی با مفصل‌های مشخص و اسکلت شماتیک\nنوار افقی دسته‌بندی تمرینات (پشت میز، گردن، شانه، پشت، کمر، شکم…)\nبخش جدید «ضعف‌ها»: گردن رو به جلو، شانه گرد، کتف بالدار، قوز، گودی کمر، دیسک کمر و گردن\nزبان‌های آلمانی، عربی و ترکی",
-  "notes_en": "3D-style figure with clear joints and a schematic skeleton\nHorizontal exercise categories (desk, neck, shoulders, upper back, lower back, abs…)\nNew Weaknesses section: forward head, rounded shoulders, winged shoulder blades, rounded back, lower-back arch, lower-back and neck discs\nGerman, Arabic and Turkish"
+  "versionCode": 12,
+  "versionName": "13.0",
+  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-13.0.apk",
+  "notes_fa": "بخش جدید «بررسی فرم بدن»: ۴ عکس قدی بگیر تا Claude قوام بدنت رو بررسی کنه و تمرین پیشنهاد بده (در نسخه‌ی وب خودکار انجام می‌شه).\nعکس‌ها روی دستگاه خودت می‌مونن.",
+  "notes_en": "New Body check: take 4 full-length photos and Claude reviews your posture and suggests exercises (automatic in the web version).\nYour photos stay on your device."
 }
