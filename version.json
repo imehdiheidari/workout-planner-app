@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "13.0",
-  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-13.0.apk",
-  "notes_fa": "بخش جدید «بررسی فرم بدن»: ۴ عکس قدی بگیر تا Claude قوام بدنت رو بررسی کنه و تمرین پیشنهاد بده (در نسخه‌ی وب خودکار انجام می‌شه).\nعکس‌ها روی دستگاه خودت می‌مونن.",
-  "notes_en": "New Body check: take 4 full-length photos and Claude reviews your posture and suggests exercises (automatic in the web version).\nYour photos stay on your device."
+  "versionCode": 13,
+  "versionName": "14.0",
+  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-14.0.apk",
+  "notes_fa": "امکان ارسال عکس‌های فرم بدن با ایمیل برای تحلیل: در بخش «بررسی فرم بدن» بعد از گرفتن ۴ عکس و زدن تیک رضایت، دکمه‌ی ایمیل عکس‌ها رو به مربی می‌فرسته.",
+  "notes_en": "Email your body-form photos for analysis: in Body check, after taking the 4 photos and ticking consent, the email button sends them to the coach."
 }
