@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "16.0",
-  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-16.0.apk",
-  "notes_fa": "دو دسته‌ی تازه در بخش تمرینات: «گرم کردن» و «سرد کردن»، هرکدام با چند حرکت آماده قبل و بعد از تمرین.",
-  "notes_en": "Two new categories in Exercises: Warm-up and Cool-down, each with ready moves for before and after your workout."
+  "versionCode": 16,
+  "versionName": "17.0",
+  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-17.0.apk",
+  "notes_fa": "دو دسته‌ی تازه در تمرینات: «گرم کردن» و «سرد کردن». به‌علاوه دکمه‌ی «بررسی به‌روزرسانی» در تنظیمات تا هر وقت خواستی خودت نسخه‌ی جدید رو چک کنی.",
+  "notes_en": "Two new Exercises categories: Warm-up and Cool-down. Plus a 'Check for update' button in Settings so you can check for a new version yourself anytime."
 }
