@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "15.0",
-  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-15.0.apk",
-  "notes_fa": "رفع اشکال افزودن عکس در «بررسی فرم بدن»: حالا می‌شه از گالری انتخاب کرد یا با دوربین عکس گرفت.",
-  "notes_en": "Fixed adding photos in Body check: you can now pick from the gallery or take a photo with the camera."
+  "versionCode": 15,
+  "versionName": "16.0",
+  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-16.0.apk",
+  "notes_fa": "دو دسته‌ی تازه در بخش تمرینات: «گرم کردن» و «سرد کردن»، هرکدام با چند حرکت آماده قبل و بعد از تمرین.",
+  "notes_en": "Two new categories in Exercises: Warm-up and Cool-down, each with ready moves for before and after your workout."
 }
