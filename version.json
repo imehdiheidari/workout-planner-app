@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "17.0",
-  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-17.0.apk",
-  "notes_fa": "دو دسته‌ی تازه در تمرینات: «گرم کردن» و «سرد کردن». به‌علاوه دکمه‌ی «بررسی به‌روزرسانی» در تنظیمات تا هر وقت خواستی خودت نسخه‌ی جدید رو چک کنی.",
-  "notes_en": "Two new Exercises categories: Warm-up and Cool-down. Plus a 'Check for update' button in Settings so you can check for a new version yourself anytime."
+  "versionCode": 17,
+  "versionName": "18.0",
+  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-18.0.apk",
+  "notes_fa": "توی گزارش هفته حالا روی هر روز می‌تونی بزنی و خلاصه‌ی اون روز باز می‌شه: برنامه‌ی روز، پیاده‌روی با تعداد قدم و معادل کیلومترش، فعالیت‌های ثبت‌شده و یادداشت.",
+  "notes_en": "In the weekly report you can now tap any day to open its summary: the day's plan, walking with step count and its km equivalent, logged activities and your note."
 }
