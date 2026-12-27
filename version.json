@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "18.0",
-  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-18.0.apk",
-  "notes_fa": "توی گزارش هفته حالا روی هر روز می‌تونی بزنی و خلاصه‌ی اون روز باز می‌شه: برنامه‌ی روز، پیاده‌روی با تعداد قدم و معادل کیلومترش، فعالیت‌های ثبت‌شده و یادداشت.",
-  "notes_en": "In the weekly report you can now tap any day to open its summary: the day's plan, walking with step count and its km equivalent, logged activities and your note."
+  "versionCode": 18,
+  "versionName": "19.0",
+  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-19.0.apk",
+  "notes_fa": "رفع باگ شمارش قدم: بعضی روزها عدد خیلی بزرگ و اشتباه (قدم خام حسگر) نشون می‌دادن. حالا هر روز درست شمرده می‌شه و مقدارهای خراب قبلی هم پاک می‌شن.",
+  "notes_en": "Fixed a step-counting bug where some days showed a huge wrong number (the raw sensor counter). Daily steps are now counted correctly and old bad values are cleaned up."
 }
