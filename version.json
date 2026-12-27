@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "20.0",
-  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-20.0.apk",
-  "notes_fa": "پیاده‌رویی که دستی ثبت می‌کنی حالا توی گزارش دقیقاً مثل روزهای خودکار نشون داده می‌شه (قدم، کیلومتر، دقیقه، کالری)؛ قدم‌ها از روی مسافتی که وارد کردی حساب و در مجموع قدم هفته هم آورده می‌شن.",
-  "notes_en": "A walk you log by hand now appears in the report exactly like auto-recorded days (steps, km, minutes, kcal); steps are derived from the distance you entered and are included in the weekly step total."
+  "versionCode": 20,
+  "versionName": "21.0",
+  "apk": "https://raw.githubusercontent.com/imehdiheidari/workout-planner-app/main/apk/workout-planner-21.0.apk",
+  "notes_fa": "ظاهر گزارش هفته تمیزتر شد: درصد و نوار رنگی کنار هر روز برداشته شد (فقط اسم روز می‌مونه و با زدنش خلاصه باز می‌شه)، و کنار «قدم» یه نشان ردپای سفید اضافه شد.",
+  "notes_en": "Cleaner weekly report: the percentage and coloured bar next to each day were removed (just the day name, tap to expand), and a white footprint mark was added next to the steps count."
 }
